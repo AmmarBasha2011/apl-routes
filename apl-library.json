@@ -1,20 +1,20 @@
 {
-  "name": "routes",
-  "package": "Routes",
-  "version": "1.0.0",
-  "title": "مكتبة routes — مكتبة routes للغة APL للغة APL",
-  "description": "مكتبة routes للغة APL. كلمات عربية للغة APL تلف حزمة routes.",
-  "entry": "routes_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Routes"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "routes"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-routes"
+ "name": "routes",
+ "package": "Routes",
+ "version": "1.0.0",
+ "title": "مكتبة routes للغة APL",
+ "description": "مكتبة routes للغة APL. كلمات عربية للغة APL تلف حزمة routes.",
+ "entry": "routes_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Routes"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "routes"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-routes"
 }
